@@ -12,4 +12,4 @@ This repository contains a draft letter from the new Management Committee to all
 - **Condominium documents:** the registered Deed of Declaration with bye-laws, and its correction deeds
 - **Records for 2025-26:** the Annual Report, budget and minutes
 
-Section 6 of the letter lists every document it refers to.
+Section 7 of the letter lists every document it refers to.
